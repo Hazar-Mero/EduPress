@@ -37,7 +37,7 @@ nav {
         li {
             height: 100%;
             color: var(--black-color);
-     
+
         }
         .active:hover {
             background-color: var(--light-gray);
@@ -175,7 +175,7 @@ del {
                 box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
                 transform: translateY(-16px);
                 h2 {
-                  color: var(--primary-color);
+                    color: var(--primary-color);
                 }
     
             }
@@ -189,19 +189,19 @@ del {
             }
         }
 
-       
+
     }
 }
 
 #courses,#Courses2{
     .courses {
-       
+    
         display: flex;
         flex-wrap: wrap;
         align-items: center;
         justify-content: center;
         gap: 35px;
-  
+        
         .card {
             max-width: 385px;
             margin-top: 50px;
@@ -581,7 +581,7 @@ footer {
         }
     }
 }
-/* ============================  Style (Courses-Blog) =========================== */
+
 .hero-top-direction{
     padding-left:var(--padding-safe) ;
     width: 100%;
@@ -601,17 +601,17 @@ footer {
 }
 #Courses2{
     padding-top: 56px !important;
- 
+    
     .Top-Courses{
         height: 43px;
-       display: flex; 
-       justify-content: space-between;
-       align-items: center;
-       h1{
+        display: flex; 
+        justify-content: space-between;
+        align-items: center;
+        h1{
         font-size: 36px;
         font-weight: 600;
-       }
-       .searsh{
+        }
+        .searsh{
         width: 350px;
         height: 31px;
         display: flex;
@@ -625,7 +625,7 @@ footer {
                 border: none;
                 border-bottom:1px solid;
                 padding-bottom: 4px
-               }
+                }
             input::placeholder{
                 font-family: 'jost';
                 font-size: 18px;
@@ -634,7 +634,7 @@ footer {
                 outline: none;
             }
         }
-       .icon-search{
+        .icon-search{
         color: var(--black-color);
         width: 15px;
         height: 15px;
@@ -643,21 +643,21 @@ footer {
         right: 0;
         }
         .icon{
-         width: 15px;
-         height: 15px;
-       }
-       .blackgrid::before{
+            width: 15px;
+            height: 15px;
+        }
+        .blackgrid::before{
         content: url("../assets/img/blackgrid.svg");
-       }
-       .blackgrid:hover::before{
+        }
+        .blackgrid:hover::before{
         content: url("../assets/img/oranggrid.svg");
-       }
-       .blackmenu::before{
+        }
+        .blackmenu::before{
         content: url("../assets/img/blackMenu.svg");
-       }
-       .blackmenu:hover::before{
+        }
+        .blackmenu:hover::before{
         content: url("../assets/img/orangMenu.svg");
-       }
+        }
     }
 }
 }
@@ -693,7 +693,7 @@ footer {
         }
     }
 }
-/* ============================  Style (Contact) =========================== */
+
 #Direct-Line,#Contact-Us{
     h1{
         font-size: 36px;
@@ -811,11 +811,11 @@ footer {
         font-weight: 500;
         font-family: 'jost'
     }
-      
+        
     }
- }
+    }
 }
-/* ============================  Style (FAQ) =========================== */
+
 #FAQ{
     padding: 56px var(--padding-safe);
     #Container{
@@ -869,7 +869,7 @@ footer {
     }
 
 }
-/* ============================ Style (Login-Register) =========================== */
+
 #login-register{
     padding: 56px var(--padding-safe);
     display: flex;
@@ -895,7 +895,7 @@ footer {
                 font-family: 'jost';
                 color: rgba(157, 157, 157, 1);
             }
-          
+            
             .check{
                 padding: 20px 0;
                 display: flex;
@@ -929,7 +929,7 @@ footer {
     }
 }
 
-/* ============================ Responsive Design =========================== */
+
 @media screen and (max-width : 992px) {
 
     nav ul,
@@ -1090,11 +1090,11 @@ footer {
     }
     #Courses2{
         padding:56px 20px ;
-      .Top-Courses{
+        .Top-Courses{
         height: 101px;
         flex-direction: column;
         align-items: start;
-      }
+        }
     }
     #Direct-Line{
         height: auto;
@@ -1105,10 +1105,10 @@ footer {
     }
     .map{
         width: 100%;
-      .ed-map{
+        .ed-map{
         border-radius: 0;
         height: 357px;
-      }
+        }
     }
     }
     #Contact-Us{
@@ -1138,7 +1138,7 @@ footer {
             }
         }
         #buttom-cont{
-          background-size:100% 100% ;
+            background-size:100% 100% ;
         }
     }
     #login-register{
